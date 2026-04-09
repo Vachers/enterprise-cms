@@ -10,7 +10,7 @@
     },
     {
       "path": "/api/webhooks/cron/batch-ai",
-      "schedule": "0 */6 * * *"
+      "schedule": "0 3 * * *"
     },
     {
       "path": "/api/webhooks/cron/scheduled-posts",
